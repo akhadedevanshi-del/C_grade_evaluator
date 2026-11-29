@@ -11,27 +11,27 @@ int main()
 	if(per>90)
 	{
 		printf("percentage=%.2f \n",per);
-		printf("student grade=merit");
+		printf("student grade= A+ ");
 	}
 	else if (per>=75 && per<=90)
 	{
 		printf("percentage=%.2f \n",per);
-		printf("student grade=distiction");
+		printf("student grade= A");
 	}
 	else if (per>=60 && per<75)
 	{
 		printf("percentage=%.2f \n",per);
-		printf("student grade=first class");
+		printf("student grade= B+ ");
 	}
 	else if (per>=45 && per<60)
 	{
 		printf("percentage=%.2f \n",per);
-		printf("student grade=second class");
+		printf("student grade= B");
 	}
 	else if (per>=35 && per<45)
 	{
 		printf("percentage=%.2f \n",per);
-		printf("student grade=third class");
+		printf("student grade= C ");
 	}
 	else
 	{
